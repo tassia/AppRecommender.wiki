@@ -8,7 +8,7 @@ Some possible strategies:
 
 - Content-based: recommend packages similar to the user installed packages, having package descriptions and debtags as data sources;
 - Collaborative: recommend packages that similar users have installed, based on popcon data;
-- Hibrid methods:
+- Hybrid methods:
   - Refine recommendation using heuristics such as most popular packages, least buggy packages etc;
   - Refine recommendation by considering users profiles;
   - Collaboration through content;
